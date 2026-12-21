@@ -1,3 +1,15 @@
+<div align="center">
+
+<a href="https://portafolio-six-neon-39.vercel.app/">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/navidad-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/navidad-light.svg"><img alt="Paulo César Pérez Martínez — Feliz Navidad" src="assets/navidad-dark.svg" width="100%"></picture>
+</a>
+
+<a href="https://portafolio-six-neon-39.vercel.app/"><img alt="Portafolio" src="https://img.shields.io/badge/PORTAFOLIO-0b1020?style=for-the-badge&logo=vercel&logoColor=22c55e"></a>
+<a href="https://www.linkedin.com/in/paulo-c-p%C3%A9rez-mtz-34734b302/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0b1020?style=for-the-badge&logo=linkedin&logoColor=fbbf24"></a>
+<a href="mailto:pau876171@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/CORREO-0b1020?style=for-the-badge&logo=gmail&logoColor=ef4444"></a>
+
+</div>
+
 # Hola, soy Paulo César 👋
 
 Estudiante de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Morelia.
